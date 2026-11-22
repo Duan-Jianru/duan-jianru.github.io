@@ -1,4 +1,6 @@
-
+- Gave a talk at the **Global Analysis and Geometry** at University of Regensburg, November 2026.
+- Gave a talk at the **Topology Seminar** at University of Oxford, November 2026. ([link](https://www.maths.ox.ac.uk/node/83183))
+- Gave a talk at the **Group Theory Seminar** at ICMAT, Madrid, October 2026.
 - Gave a talk at the **天津几何拓扑研讨会** at Tianjin University, Tianjin, April 2026.
 - Gave a short lecture at the **Shanghai Institute for Mathematics and Interdisciplinary Sciences (SIMIS)**, April 2026. ([lecture notes](/papers/Note_SIMIS_L2Betti.pdf))
 - Gave a talk at the **21st East Asian Conference on Geometric Topology** at Ewha Womans University, Seoul, February 2026. ([link](https://gt.postech.ac.kr/eacgt2026/), [slides](/papers/Slide_EACGT.pdf))
