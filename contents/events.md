@@ -1,3 +1,4 @@
+- Gave a talk at the **Bonn Geometric Group Theory Seminar** at University of Bonn, November 2026.
 - Gave a talk at the **Global Analysis and Geometry** at University of Regensburg, November 2026.
 - Gave a talk at the **Topology Seminar** at University of Oxford, November 2026. ([link](https://www.maths.ox.ac.uk/node/83183))
 - Gave a talk at the **Group Theory Seminar** at ICMAT, Madrid, October 2026.
